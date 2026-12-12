@@ -1,0 +1,24 @@
+{
+  "name": "chat-workspace",
+  "version": "1.0.5",
+  "author": {
+    "name": "mmcco"
+  },
+  "description": "Give any conversation a set of contextual work surfaces with six ready-made workflows (skills): capture context, triage tasks, compare versions, find a note or clip, import a dock, and review context. Backed by the public Chat Workspace MCP server.",
+  "license": "LicenseRef-mmcco-Free-Use",
+  "displayName": "Chat Workspace",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "workspace",
+    "productivity",
+    "tasks",
+    "notes",
+    "versioning"
+  ],
+  "homepage": "https://connecteur-chat-workspace.vercel.app",
+  "repository": "https://github.com/DEVMTCX/chat-workspace-plugin",
+  "privacyPolicyUrl": "https://connecteur-chat-workspace.vercel.app/privacy",
+  "supportUrl": "https://connecteur-chat-workspace.vercel.app",
+  "termsOfServiceUrl": "https://connecteur-chat-workspace.vercel.app/terms",
+  "documentationUrl": "https://github.com/DEVMTCX/chat-workspace-plugin/blob/main/README.md"
+}
